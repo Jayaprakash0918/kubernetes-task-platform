@@ -13,7 +13,7 @@ def home():
     return jsonify({
         "application": "Task Management API",
         "status": "running",
-        "version": "0.1"
+        "version": "0.2"
     })
 
 
